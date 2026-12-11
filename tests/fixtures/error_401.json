@@ -1,0 +1,13 @@
+{
+ "method": "GET",
+ "path": "/user",
+ "kind": "full",
+ "status": 401,
+ "link": null,
+ "captured_params": {},
+ "body": {
+  "message": "Bad credentials",
+  "documentation_url": "https://docs.github.com/rest",
+  "status": "401"
+ }
+}

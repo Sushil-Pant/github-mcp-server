@@ -1,0 +1,13 @@
+{
+ "method": "GET",
+ "path": "/repos/modelcontextprotocol/this-repo-does-not-exist-xyz",
+ "kind": "full",
+ "status": 404,
+ "link": null,
+ "captured_params": {},
+ "body": {
+  "message": "Not Found",
+  "documentation_url": "https://docs.github.com/rest/repos/repos#get-a-repository",
+  "status": "404"
+ }
+}

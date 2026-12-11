@@ -1,0 +1,458 @@
+{
+ "method": "GET",
+ "path": "/repos/modelcontextprotocol/python-sdk/contents/",
+ "kind": "full",
+ "status": 200,
+ "link": null,
+ "captured_params": {},
+ "body": [
+  {
+   "name": ".claude",
+   "path": ".claude",
+   "sha": "e8e3136789f73b3fa04b0b471f2d69bc986492c7",
+   "size": 0,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/.claude?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/tree/main/.claude",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/e8e3136789f73b3fa04b0b471f2d69bc986492c7",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/.claude?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/e8e3136789f73b3fa04b0b471f2d69bc986492c7",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/tree/main/.claude"
+   }
+  },
+  {
+   "name": ".git-blame-ignore-revs",
+   "path": ".git-blame-ignore-revs",
+   "sha": "9fd6c03c7295b844588756695ae854b3905f7a06",
+   "size": 307,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/.git-blame-ignore-revs?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/.git-blame-ignore-revs",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/9fd6c03c7295b844588756695ae854b3905f7a06",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/.git-blame-ignore-revs",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/.git-blame-ignore-revs?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/9fd6c03c7295b844588756695ae854b3905f7a06",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/.git-blame-ignore-revs"
+   }
+  },
+  {
+   "name": ".gitattributes",
+   "path": ".gitattributes",
+   "sha": "0ab37448503f3e1d17169af65a5963a77d0e571c",
+   "size": 45,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/.gitattributes?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/.gitattributes",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/0ab37448503f3e1d17169af65a5963a77d0e571c",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/.gitattributes",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/.gitattributes?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/0ab37448503f3e1d17169af65a5963a77d0e571c",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/.gitattributes"
+   }
+  },
+  {
+   "name": ".github",
+   "path": ".github",
+   "sha": "790b7ba32487d3acc21c53929474345a17204750",
+   "size": 0,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/.github?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/tree/main/.github",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/790b7ba32487d3acc21c53929474345a17204750",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/.github?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/790b7ba32487d3acc21c53929474345a17204750",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/tree/main/.github"
+   }
+  },
+  {
+   "name": ".gitignore",
+   "path": ".gitignore",
+   "sha": "a63ec932ca030ed3c6bb84dc2d4fd8efc0909cae",
+   "size": 3534,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/.gitignore?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/.gitignore",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/a63ec932ca030ed3c6bb84dc2d4fd8efc0909cae",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/.gitignore",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/.gitignore?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/a63ec932ca030ed3c6bb84dc2d4fd8efc0909cae",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/.gitignore"
+   }
+  },
+  {
+   "name": ".pre-commit-config.yaml",
+   "path": ".pre-commit-config.yaml",
+   "sha": "94fc4cf1520caf94d3f36885d588f65d126cb3ea",
+   "size": 1672,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/.pre-commit-config.yaml?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/.pre-commit-config.yaml",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/94fc4cf1520caf94d3f36885d588f65d126cb3ea",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/.pre-commit-config.yaml",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/.pre-commit-config.yaml?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/94fc4cf1520caf94d3f36885d588f65d126cb3ea",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/.pre-commit-config.yaml"
+   }
+  },
+  {
+   "name": "AGENTS.md",
+   "path": "AGENTS.md",
+   "sha": "4a94783bea501b7f3d2a8a0c9611f9fbdb1fd280",
+   "size": 8714,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/AGENTS.md?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/AGENTS.md",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/4a94783bea501b7f3d2a8a0c9611f9fbdb1fd280",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/AGENTS.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/AGENTS.md?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/4a94783bea501b7f3d2a8a0c9611f9fbdb1fd280",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/AGENTS.md"
+   }
+  },
+  {
+   "name": "CLAUDE.md",
+   "path": "CLAUDE.md",
+   "sha": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+   "size": 11,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/CLAUDE.md?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/CLAUDE.md",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/CLAUDE.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/CLAUDE.md?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/CLAUDE.md"
+   }
+  },
+  {
+   "name": "CODE_OF_CONDUCT.md",
+   "path": "CODE_OF_CONDUCT.md",
+   "sha": "985a28566c0c986d2a6317a2ea4abe0083193900",
+   "size": 5231,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/CODE_OF_CONDUCT.md?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/CODE_OF_CONDUCT.md",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/985a28566c0c986d2a6317a2ea4abe0083193900",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/CODE_OF_CONDUCT.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/CODE_OF_CONDUCT.md?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/985a28566c0c986d2a6317a2ea4abe0083193900",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/CODE_OF_CONDUCT.md"
+   }
+  },
+  {
+   "name": "CONTRIBUTING.md",
+   "path": "CONTRIBUTING.md",
+   "sha": "005cf2360d66b484bc811241a3b43c83cba0e456",
+   "size": 12054,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/CONTRIBUTING.md?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/CONTRIBUTING.md",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/005cf2360d66b484bc811241a3b43c83cba0e456",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/CONTRIBUTING.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/CONTRIBUTING.md?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/005cf2360d66b484bc811241a3b43c83cba0e456",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/CONTRIBUTING.md"
+   }
+  },
+  {
+   "name": "DEPENDENCY_POLICY.md",
+   "path": "DEPENDENCY_POLICY.md",
+   "sha": "961157b3781262876b1d5faf8718244e6b174bf9",
+   "size": 1888,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/DEPENDENCY_POLICY.md?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/DEPENDENCY_POLICY.md",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/961157b3781262876b1d5faf8718244e6b174bf9",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/DEPENDENCY_POLICY.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/DEPENDENCY_POLICY.md?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/961157b3781262876b1d5faf8718244e6b174bf9",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/DEPENDENCY_POLICY.md"
+   }
+  },
+  {
+   "name": "LICENSE",
+   "path": "LICENSE",
+   "sha": "3d48435454b105021b4f777c11b6b07d8d2ffea3",
+   "size": 1071,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/LICENSE?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/LICENSE",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/3d48435454b105021b4f777c11b6b07d8d2ffea3",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/LICENSE",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/LICENSE?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/3d48435454b105021b4f777c11b6b07d8d2ffea3",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/LICENSE"
+   }
+  },
+  {
+   "name": "README.md",
+   "path": "README.md",
+   "sha": "50ea0ed227b72de82917d67d678d1d24783ab2e9",
+   "size": 4561,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/README.md?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/README.md",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/50ea0ed227b72de82917d67d678d1d24783ab2e9",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/README.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/README.md?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/50ea0ed227b72de82917d67d678d1d24783ab2e9",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/README.md"
+   }
+  },
+  {
+   "name": "RELEASE.md",
+   "path": "RELEASE.md",
+   "sha": "cada37480cb810a1fa3be653e06e4a0160e7e764",
+   "size": 7860,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/RELEASE.md?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/RELEASE.md",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/cada37480cb810a1fa3be653e06e4a0160e7e764",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/RELEASE.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/RELEASE.md?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/cada37480cb810a1fa3be653e06e4a0160e7e764",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/RELEASE.md"
+   }
+  },
+  {
+   "name": "ROADMAP.md",
+   "path": "ROADMAP.md",
+   "sha": "dfdcc41a479c1297c14a888f37cd59286dc32701",
+   "size": 2178,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/ROADMAP.md?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/ROADMAP.md",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/dfdcc41a479c1297c14a888f37cd59286dc32701",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/ROADMAP.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/ROADMAP.md?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/dfdcc41a479c1297c14a888f37cd59286dc32701",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/ROADMAP.md"
+   }
+  },
+  {
+   "name": "SECURITY.md",
+   "path": "SECURITY.md",
+   "sha": "5a69875124adf2ab3a8d5bccc58f6545b0c9712a",
+   "size": 1691,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/SECURITY.md?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/SECURITY.md",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/5a69875124adf2ab3a8d5bccc58f6545b0c9712a",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/SECURITY.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/SECURITY.md?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/5a69875124adf2ab3a8d5bccc58f6545b0c9712a",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/SECURITY.md"
+   }
+  },
+  {
+   "name": "VERSIONING.md",
+   "path": "VERSIONING.md",
+   "sha": "bc80d51aef1d31003d5352db08df5d3ef173c016",
+   "size": 3993,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/VERSIONING.md?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/VERSIONING.md",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/bc80d51aef1d31003d5352db08df5d3ef173c016",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/VERSIONING.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/VERSIONING.md?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/bc80d51aef1d31003d5352db08df5d3ef173c016",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/VERSIONING.md"
+   }
+  },
+  {
+   "name": "docs",
+   "path": "docs",
+   "sha": "4359114486166880499a26b1802e14dd1487cf00",
+   "size": 0,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/docs?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/tree/main/docs",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/4359114486166880499a26b1802e14dd1487cf00",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/docs?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/4359114486166880499a26b1802e14dd1487cf00",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/tree/main/docs"
+   }
+  },
+  {
+   "name": "docs_src",
+   "path": "docs_src",
+   "sha": "fdc8f60104e4f813337b487dc977d1bb6ce98736",
+   "size": 0,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/docs_src?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/tree/main/docs_src",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/fdc8f60104e4f813337b487dc977d1bb6ce98736",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/docs_src?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/fdc8f60104e4f813337b487dc977d1bb6ce98736",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/tree/main/docs_src"
+   }
+  },
+  {
+   "name": "examples",
+   "path": "examples",
+   "sha": "33f3fdcba0a382072f98e271545caa1bda3f3818",
+   "size": 0,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/examples?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/tree/main/examples",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/33f3fdcba0a382072f98e271545caa1bda3f3818",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/examples?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/33f3fdcba0a382072f98e271545caa1bda3f3818",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/tree/main/examples"
+   }
+  },
+  {
+   "name": "i18n",
+   "path": "i18n",
+   "sha": "b78bf58e322f524516a055771af08d0e103a46a9",
+   "size": 0,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/i18n?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/tree/main/i18n",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/b78bf58e322f524516a055771af08d0e103a46a9",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/i18n?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/b78bf58e322f524516a055771af08d0e103a46a9",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/tree/main/i18n"
+   }
+  },
+  {
+   "name": "mkdocs.yml",
+   "path": "mkdocs.yml",
+   "sha": "62f064036637bf6a395e94db17d55f71e446598a",
+   "size": 7489,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/mkdocs.yml?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/mkdocs.yml",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/62f064036637bf6a395e94db17d55f71e446598a",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/mkdocs.yml",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/mkdocs.yml?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/62f064036637bf6a395e94db17d55f71e446598a",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/mkdocs.yml"
+   }
+  },
+  {
+   "name": "pyproject.toml",
+   "path": "pyproject.toml",
+   "sha": "6d7626d79b4a78c66e5dd1837b28530e677a0d34",
+   "size": 13029,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/pyproject.toml?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/pyproject.toml",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/6d7626d79b4a78c66e5dd1837b28530e677a0d34",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/pyproject.toml",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/pyproject.toml?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/6d7626d79b4a78c66e5dd1837b28530e677a0d34",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/pyproject.toml"
+   }
+  },
+  {
+   "name": "schema",
+   "path": "schema",
+   "sha": "622d5a30158d45b297357f696a95f47eff4482c0",
+   "size": 0,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/schema?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/tree/main/schema",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/622d5a30158d45b297357f696a95f47eff4482c0",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/schema?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/622d5a30158d45b297357f696a95f47eff4482c0",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/tree/main/schema"
+   }
+  },
+  {
+   "name": "scripts",
+   "path": "scripts",
+   "sha": "5641366deca573794018a6a232a6aca7d344afd8",
+   "size": 0,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/scripts?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/tree/main/scripts",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/5641366deca573794018a6a232a6aca7d344afd8",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/scripts?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/5641366deca573794018a6a232a6aca7d344afd8",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/tree/main/scripts"
+   }
+  },
+  {
+   "name": "src",
+   "path": "src",
+   "sha": "aa5217b77f1a84902f940d512d8f83ffba1c25b1",
+   "size": 0,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/src?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/tree/main/src",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/aa5217b77f1a84902f940d512d8f83ffba1c25b1",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/src?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/aa5217b77f1a84902f940d512d8f83ffba1c25b1",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/tree/main/src"
+   }
+  },
+  {
+   "name": "tests",
+   "path": "tests",
+   "sha": "9c7a49ee0268b4904c4cf640d5b8d1b218a14323",
+   "size": 0,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/tests?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/tree/main/tests",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/9c7a49ee0268b4904c4cf640d5b8d1b218a14323",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/tests?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/trees/9c7a49ee0268b4904c4cf640d5b8d1b218a14323",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/tree/main/tests"
+   }
+  },
+  {
+   "name": "uv.lock",
+   "path": "uv.lock",
+   "sha": "3b718ff8680ab4278bd7e44f766f326a08e766b8",
+   "size": 438371,
+   "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/uv.lock?ref=main",
+   "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/uv.lock",
+   "git_url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/3b718ff8680ab4278bd7e44f766f326a08e766b8",
+   "download_url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/uv.lock",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/modelcontextprotocol/python-sdk/contents/uv.lock?ref=main",
+    "git": "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/3b718ff8680ab4278bd7e44f766f326a08e766b8",
+    "html": "https://github.com/modelcontextprotocol/python-sdk/blob/main/uv.lock"
+   }
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "mode": "replay",
+    "rounds": 100,
+    "token_method": "tiktoken cl100k_base (exact)",
+    "data_source": "real GitHub responses for modelcontextprotocol/python-sdk recorded 2026-12-11, replayed offline",
+    "latency_scope": "server + MCP protocol overhead only, NO network",
+    "python": "3.14.6",
+    "mcp": "1.30.0",
+    "httpx": "0.28.1",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "timestamp_utc": "2026-12-11T06:20:50Z",
+    "command": "python scripts/benchmark.py"
+  },
+  "success": {
+    "calls": 900,
+    "success_rate_pct": 100.0,
+    "input_schema_pass_pct": 100.0,
+    "output_schema_pass_pct": 100.0,
+    "failures": []
+  },
+  "latency": {
+    "n": 900,
+    "avg_ms": 9.11418066666935,
+    "p95_ms": 14.337400000158596
+  },
+  "per_tool": [
+    {
+      "name": "search_repositories",
+      "n": 100,
+      "avg_ms": 8.247381999997287,
+      "p95_ms": 9.89860000004228,
+      "success_rate_pct": 100.0,
+      "raw_bytes": 58338,
+      "pruned_bytes": 6136,
+      "bytes_reduction_pct": 89.48198429839898,
+      "raw_tokens": 16202,
+      "pruned_tokens": 1702,
+      "token_reduction_pct": 89.49512405875818,
+      "counts_toward_total": true
+    },
+    {
+      "name": "get_repo_overview",
+      "n": 100,
+      "avg_ms": 11.429491000001235,
+      "p95_ms": 14.287599999988743,
+      "success_rate_pct": 100.0,
+      "raw_bytes": 7218,
+      "pruned_bytes": 635,
+      "bytes_reduction_pct": 91.20254918259906,
+      "raw_tokens": 1659,
+      "pruned_tokens": 182,
+      "token_reduction_pct": 89.0295358649789,
+      "counts_toward_total": true
+    },
+    {
+      "name": "get_file_contents (file)",
+      "n": 100,
+      "avg_ms": 6.591461999987587,
+      "p95_ms": 8.148800000071788,
+      "success_rate_pct": 100.0,
+      "raw_bytes": 7147,
+      "pruned_bytes": 4868,
+      "bytes_reduction_pct": 31.88750524695676,
+      "raw_tokens": 4713,
+      "pruned_tokens": 1334,
+      "token_reduction_pct": 71.69531084235095,
+      "counts_toward_total": true
+    },
+    {
+      "name": "get_file_contents (dir)",
+      "n": 100,
+      "avg_ms": 7.248309000005975,
+      "p95_ms": 9.290100000043822,
+      "success_rate_pct": 100.0,
+      "raw_bytes": 22633,
+      "pruned_bytes": 1830,
+      "bytes_reduction_pct": 91.91446118499536,
+      "raw_tokens": 6380,
+      "pruned_tokens": 534,
+      "token_reduction_pct": 91.63009404388714,
+      "counts_toward_total": true
+    },
+    {
+      "name": "list_issues",
+      "n": 100,
+      "avg_ms": 14.152487000010296,
+      "p95_ms": 17.3080999998092,
+      "success_rate_pct": 100.0,
+      "raw_bytes": 177715,
+      "pruned_bytes": 8636,
+      "bytes_reduction_pct": 95.14053400106913,
+      "raw_tokens": 47757,
+      "pruned_tokens": 2581,
+      "token_reduction_pct": 94.59555667232028,
+      "counts_toward_total": true
+    },
+    {
+      "name": "list_pull_requests",
+      "n": 100,
+      "avg_ms": 12.44952499998817,
+      "p95_ms": 13.107300000001487,
+      "success_rate_pct": 100.0,
+      "raw_bytes": 219455,
+      "pruned_bytes": 4001,
+      "bytes_reduction_pct": 98.17684718962886,
+      "raw_tokens": 55293,
+      "pruned_tokens": 1172,
+      "token_reduction_pct": 97.88038268858625,
+      "counts_toward_total": true
+    },
+    {
+      "name": "get_pr_diff_summary",
+      "n": 100,
+      "avg_ms": 9.381829000012658,
+      "p95_ms": 11.303600000019287,
+      "success_rate_pct": 100.0,
+      "raw_bytes": 28010,
+      "pruned_bytes": 688,
+      "bytes_reduction_pct": 97.54373438057836,
+      "raw_tokens": 6976,
+      "pruned_tokens": 179,
+      "token_reduction_pct": 97.43405963302753,
+      "counts_toward_total": true
+    },
+    {
+      "name": "get_rate_limit_status",
+      "n": 100,
+      "avg_ms": 6.205786000014086,
+      "p95_ms": 7.925800000066374,
+      "success_rate_pct": 100.0,
+      "raw_bytes": 423,
+      "pruned_bytes": 245,
+      "bytes_reduction_pct": 42.080378250591025,
+      "raw_tokens": 134,
+      "pruned_tokens": 69,
+      "token_reduction_pct": 48.50746268656716,
+      "counts_toward_total": false
+    },
+    {
+      "name": "create_issue (dry_run)",
+      "n": 100,
+      "avg_ms": 6.321355000006861,
+      "p95_ms": 7.548000000042521,
+      "success_rate_pct": 100.0,
+      "raw_bytes": 7159,
+      "pruned_bytes": 499,
+      "bytes_reduction_pct": 93.0297527587652,
+      "raw_tokens": 1638,
+      "pruned_tokens": 105,
+      "token_reduction_pct": 93.58974358974359,
+      "counts_toward_total": false
+    }
+  ],
+  "reduction": {
+    "tools_counted": 7,
+    "raw_bytes": 520516,
+    "pruned_bytes": 26794,
+    "raw_tokens": 138980,
+    "pruned_tokens": 7684,
+    "bytes_reduction_pct": 94.85241567982541,
+    "token_reduction_pct": 94.47114692761548
+  },
+  "errors": {
+    "total": 17,
+    "passed": 17,
+    "accuracy_pct": 100.0,
+    "scenarios": [
+      {
+        "name": "404 not found (real recorded body)",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "401 bad credentials (real recorded body)",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "403 permission denied",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "403 primary rate limit (reset in 1h)",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "429 with Retry-After: 120",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "403 secondary limit, Retry-After: 90",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "exhausted quota: 2nd call must not hit network",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "422 on issue creation (details preserved)",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "500 after retries",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "502 non-JSON HTML body",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "network timeout",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "bad input: malformed owner",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "bad input: limit out of range",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "bad input: path traversal",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "write blocked: flag/token absent",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "recovers: 503 then 200 (transparent retry)",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "recovers: Retry-After 1s waited out",
+        "passed": true,
+        "detail": ""
+      }
+    ]
+  }
+}

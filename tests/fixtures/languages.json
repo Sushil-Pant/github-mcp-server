@@ -1,0 +1,14 @@
+{
+ "method": "GET",
+ "path": "/repos/modelcontextprotocol/python-sdk/languages",
+ "kind": "full",
+ "status": 200,
+ "link": null,
+ "captured_params": {},
+ "body": {
+  "Python": 5775906,
+  "Shell": 8626,
+  "JavaScript": 2276,
+  "HTML": 76
+ }
+}
