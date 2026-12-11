@@ -105,18 +105,16 @@ npx @modelcontextprotocol/inspector python -m github_mcp
 
 ```mermaid
 flowchart LR
-    C["MCP Client<br/>(VS Code / Claude / Inspector)"]
-    subgraph S["MCP Server (FastMCP, stdio)"]
-        direction TB
-        M["Tools · Resources · Prompts"]
-        V["Validation & Pruning Layer<br/>Pydantic inputs → whitelist pruners → compact outputs"]
-        G["Async GitHub Client<br/>Rate-limit tracker · Retry/backoff · Pagination"]
-        M --> V --> G
-    end
+    C["MCP Client<br/>VS Code, Claude, Inspector"]
+    M["MCP Server<br/>Tools, Resources, Prompts"]
+    V["Validation and Pruning Layer<br/>Pydantic inputs, whitelist pruners"]
+    G["Async GitHub Client<br/>Rate-limit tracker, Retry, Pagination"]
     A["GitHub REST API"]
-    C -- "JSON-RPC over stdio" --> M
-    G -- "HTTPS (httpx)" --> A
-    A -. "pruned JSON / structured errors" .-> C
+    C -->|JSON-RPC over stdio| M
+    M --> V
+    V --> G
+    G -->|HTTPS httpx| A
+    A -.->|pruned JSON or structured errors| C
 ```
 
 Dependencies point one way: `tools → pruners/models → client`. The `client/` package has no MCP imports.
