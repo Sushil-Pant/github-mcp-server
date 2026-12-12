@@ -6,7 +6,7 @@ Cost: **$0**. Runs locally over `stdio`, uses the free GitHub REST API, no hoste
 
 ---
 
-## 1. What You Built
+## 1. What I Built
 
 **Problem.** Pointing an LLM at the raw GitHub API wastes context (a single repo object is ~7 KB of URL templates and IDs), fails opaquely on rate limits, and risks accidental writes. This server sits in between: it validates inputs, prunes outputs, translates errors into recoverable, structured messages, and gates every write.
 
